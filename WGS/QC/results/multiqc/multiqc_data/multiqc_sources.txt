@@ -1,0 +1,13 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR11318250_2	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318250_2_fastqc.zip
+FastQC	all_sections	SRR11318247_2	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318247_2_fastqc.zip
+FastQC	all_sections	SRR11318249_2	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318249_2_fastqc.zip
+FastQC	all_sections	SRR11318249_1	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318249_1_fastqc.zip
+FastQC	all_sections	SRR11318251_2	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318251_2_fastqc.zip
+FastQC	all_sections	SRR11318248_2	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318248_2_fastqc.zip
+FastQC	all_sections	SRR11318250_1	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318250_1_fastqc.zip
+FastQC	all_sections	SRR11318248_1	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318248_1_fastqc.zip
+FastQC	all_sections	SRR11318252_2	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318252_2_fastqc.zip
+FastQC	all_sections	SRR11318252_1	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318252_1_fastqc.zip
+FastQC	all_sections	SRR11318247_1	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318247_1_fastqc.zip
+FastQC	all_sections	SRR11318251_1	/cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc/SRR11318251_1_fastqc.zip

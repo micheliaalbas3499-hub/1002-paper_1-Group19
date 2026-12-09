@@ -1,0 +1,4 @@
+[2026-11-29 03:30:10,312] multiqc.core.version_check                         [WARNING]  MultiQC Version v1.35 now available!
+[2026-11-29 03:30:10,313] multiqc.core.file_search                           [INFO   ]  Search path: /cephfs/volumes/hpc_data_usr/k26111026/0e365adf-d4ad-4d5e-9d8f-043d1a16bbad/group_project_1002/qc/WGS/fastqc
+[2026-11-29 03:30:11,449] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 12 reports
+[2026-11-29 03:30:12,118] multiqc.plots.violin                               [WARNING]  Tried to make table/violin plot, but had no data. pconfig: {'namespace': 'FastQC', 'id': 'fastqc_top_overrepresented_sequences_table', 'title': 'FastQC: Top overrepresented sequences', 'col1_header': 'Overrepresented sequence', 'sort_rows': False}
