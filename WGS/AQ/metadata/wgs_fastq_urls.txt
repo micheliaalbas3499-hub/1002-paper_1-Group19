@@ -1,0 +1,12 @@
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/048/SRR11318248/SRR11318248_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/048/SRR11318248/SRR11318248_2.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/050/SRR11318250/SRR11318250_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/050/SRR11318250/SRR11318250_2.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/047/SRR11318247/SRR11318247_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/047/SRR11318247/SRR11318247_2.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/049/SRR11318249/SRR11318249_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/049/SRR11318249/SRR11318249_2.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/051/SRR11318251/SRR11318251_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/051/SRR11318251/SRR11318251_2.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/052/SRR11318252/SRR11318252_1.fastq.gz
+https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR113/052/SRR11318252/SRR11318252_2.fastq.gz
