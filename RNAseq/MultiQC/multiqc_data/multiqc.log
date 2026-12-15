@@ -1,0 +1,3 @@
+[2026-12-14 03:34:09,249] multiqc.core.version_check                         [WARNING]  MultiQC Version v1.35 now available!
+[2026-12-14 03:34:09,250] multiqc.core.file_search                           [INFO   ]  Search path: /scratch/users/k26136104/group_project_1002/QC/RNAseq/FastQC
+[2026-12-14 03:34:09,869] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 8 reports
