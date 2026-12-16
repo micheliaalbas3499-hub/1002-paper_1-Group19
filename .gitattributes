@@ -1,2 +1,2 @@
 *.sh text eol=lf
-WGS/AQ/metadata/*.txt text eol=lf
+WGS/AQ/method1/data/wgs_fastq_*.txt text eol=lf

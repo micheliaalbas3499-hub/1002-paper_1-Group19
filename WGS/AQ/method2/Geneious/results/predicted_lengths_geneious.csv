@@ -1,0 +1,5 @@
+Sample,First_stop_codon,Predicted_protein_aa,Shortening_aa,Frameshift_tail_aa
+reference,805,804,0,0
+yMCa,263,262,542,0
+yMCb,646,645,159,20
+yMCc,392,391,413,0
