@@ -1,0 +1,11 @@
+Name,Minimum,Maximum,Length,Amino Acid Change,CDS Position,Change,Codon Change,Coverage,Polymorphism Type,Protein Effect,Variant Frequency,Variant P-Value (approximate)
+T,1059399,1059398,0,,367,(T)10 -> (T)11,,144,Insertion (tandem repeat),Frame Shift,97.9%,0.0
+T,1006044,1006044,1,L -> M,943,A -> T,TTG -> ATG,213,SNP (transversion),Substitution,99.5%,0.0
+G,985167,985168,2,,521,AG -> G,,220 -> 224,Deletion,Extension,100.0%,0.0
+,985131,985131,1,,485,(A)3 -> (A)2,,234,Deletion (tandem repeat),Frame Shift,100.0%,0.0
+G,664433,664433,1,E -> G,2399,A -> G,GAA -> GGA,173,SNP (transition),Substitution,99.4%,0.0
+C,623329,623329,1,,1176,G -> C,,163,SNP (transversion),Truncation,99.4%,0.0
+T,623322,623322,1,F -> I,1183,A -> T,TTT -> ATT,165,SNP (transversion),Substitution,100.0%,0.0
+,602327,602327,1,,950,(T)4 -> (T)3,,110,Deletion (tandem repeat),Frame Shift,100.0%,1.0E-275
+T,80696,80696,1,F -> L,525,A -> T,TTT -> TTA,63,SNP (transversion),Substitution,93.7%,4.7E-166
+TT,80693,80694,2,,527,AA -> TT,,53,Substitution,Truncation,92.5%,3.7E-147
