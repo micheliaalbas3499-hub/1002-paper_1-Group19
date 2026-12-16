@@ -1,0 +1,9 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR11318270_2	/scratch/users/k26136104/group_project_1002/QC/RNAseq/FastQC/SRR11318270_2_fastqc.zip
+FastQC	all_sections	SRR11318268_1	/scratch/users/k26136104/group_project_1002/QC/RNAseq/FastQC/SRR11318268_1_fastqc.zip
+FastQC	all_sections	SRR11318269_2	/scratch/users/k26136104/group_project_1002/QC/RNAseq/FastQC/SRR11318269_2_fastqc.zip
+FastQC	all_sections	SRR11318271_2	/scratch/users/k26136104/group_project_1002/QC/RNAseq/FastQC/SRR11318271_2_fastqc.zip
+FastQC	all_sections	SRR11318269_1	/scratch/users/k26136104/group_project_1002/QC/RNAseq/FastQC/SRR11318269_1_fastqc.zip
+FastQC	all_sections	SRR11318270_1	/scratch/users/k26136104/group_project_1002/QC/RNAseq/FastQC/SRR11318270_1_fastqc.zip
+FastQC	all_sections	SRR11318271_1	/scratch/users/k26136104/group_project_1002/QC/RNAseq/FastQC/SRR11318271_1_fastqc.zip
+FastQC	all_sections	SRR11318268_2	/scratch/users/k26136104/group_project_1002/QC/RNAseq/FastQC/SRR11318268_2_fastqc.zip

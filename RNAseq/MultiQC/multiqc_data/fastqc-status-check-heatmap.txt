@@ -1,0 +1,9 @@
+.	Basic Statistics	Per Base Sequence Quality	Per Sequence Quality Scores	Per Base Sequence Content	Per Sequence GC Content	Per Base N Content	Sequence Length Distribution	Sequence Duplication Levels	Overrepresented Sequences	Adapter Content
+SRR11318268_1	1	1	1	0.25	1	1	0.5	0.25	1	1
+SRR11318268_2	1	1	1	0.25	0.5	1	0.5	0.25	0.5	1
+SRR11318269_1	1	1	1	0.25	1	1	0.5	0.25	1	1
+SRR11318269_2	1	1	1	0.25	0.5	1	0.5	0.25	0.5	1
+SRR11318270_1	1	1	1	0.25	1	1	0.5	0.25	1	1
+SRR11318270_2	1	1	1	0.25	0.5	1	0.5	0.25	0.5	1
+SRR11318271_1	1	1	1	0.25	1	1	0.5	0.25	1	1
+SRR11318271_2	1	1	1	0.25	0.5	1	0.5	0.25	0.5	1
