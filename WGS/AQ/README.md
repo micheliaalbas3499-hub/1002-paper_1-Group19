@@ -21,11 +21,11 @@ The download manifests and archived cohort CSV now live under `method1/data/`, a
 | Folder | What it contains |
 | --- | --- |
 | `method2/Geneious/data/` | Local copies of the untrimmed ENA paired-end FASTQs for `yMCa`, `yMCb`, and `yMCc`. Both methods use the same [download URLs](method1/data/wgs_fastq_urls.txt) and [MD5 checksums](method1/data/wgs_fastq_md5.txt). |
-| `method2/Geneious/reference/` | Local copies of the CEN.PK 113-7D reference. Import the annotated `GCA_000269885.1_ASM26988v1_genomic.gbff` into Geneious. The length-check script reads the matching `GCA_000269885.1_ASM26988v1_genomic.fna`. [Step 2.3](#23-download-and-import-the-cenpk-113-7d-reference) links to both files. |
+| `method2/Geneious/reference/` | The repository includes the CEN.PK 113-7D [GenBank file](method2/Geneious/reference/GCA_000269885.1_ASM26988v1_genomic.gbff) for Geneious import and the matching [FASTA file](method2/Geneious/reference/GCA_000269885.1_ASM26988v1_genomic.fna) for the length check. [Step 2.3](#23-prepare-and-import-the-cenpk-113-7d-reference) gives the import steps and backup NCBI links. |
 | `method2/Geneious/scripts/` | The [length-check script](method2/Geneious/scripts/predict_geneious_lengths.py) reads the reference FASTA and the three exported variant CSVs. Alignment and variant calling are performed in the Geneious desktop application. |
 | `method2/Geneious/results/` | Three HTML assembly reports (one per evolved sample), three chromosome VII variant exports named `<sample>_Geneious_variants.csv`, and the [archived protein-length CSV](method2/Geneious/results/predicted_lengths_geneious.csv) for the reference and three evolved samples. |
 
-The Geneious raw-read folder is now `method2/Geneious/data/`. Keep the downloaded FASTQs and references as local working files. The files to share in GitHub are the Python script and the seven files in `method2/Geneious/results/`.
+Download the raw FASTQs from ENA into the local `method2/Geneious/data/` working directory. A clone of this repository provides the two reference files, the Python script, and the seven archived files in `method2/Geneious/results/`.
 
 ## Method 1 — BWA-MEM, BAM files, and bcftools on CREATE HPC
 
@@ -52,11 +52,22 @@ Run the commands from the repository root on CREATE HPC. Use a fresh working cop
    (cd raw/wgs && md5sum -c ../../WGS/AQ/method1/data/wgs_fastq_md5.txt && touch DOWNLOAD_COMPLETE)
    ```
 
-2. **Create the software environment.** With `micromamba` available, install the versions used for the WGS pipeline under `envs/fig2b_mamba`, the environment used by the pipeline, variant export, and length check.
+2. **Create the software environment.** From the repository root, use one of the following commands to install the pinned tools under `envs/fig2b_mamba`. The pipeline, variant export, and length check use this prefix. If `micromamba` is available, use:
 
    ```bash
    micromamba create -y -p "$PWD/envs/fig2b_mamba" \
      -c conda-forge -c bioconda --strict-channel-priority \
+     fastqc=0.12.1 fastp=0.23.4 bwa=0.7.18 \
+     samtools=1.20 bcftools=1.20 multiqc=1.25.1
+   ```
+
+   On CREATE, if `micromamba` is unavailable, load the documented Miniforge module and use its Conda command with the same package versions and prefix. [CREATE virtual environments guide](https://docs.er.kcl.ac.uk/CREATE/tools/virtual_environments/#mamba)
+
+   ```bash
+   module load miniforge3/26.1.1-3 &&
+   CONDA_PKGS_DIRS="$PWD/envs/.conda-pkgs" CONDA_OVERRIDE_ARCHSPEC=x86_64_v3 \
+   conda create -y -p "$PWD/envs/fig2b_mamba" \
+     --override-channels -c conda-forge -c bioconda --strict-channel-priority \
      fastqc=0.12.1 fastp=0.23.4 bwa=0.7.18 \
      samtools=1.20 bcftools=1.20 multiqc=1.25.1
    ```
@@ -197,9 +208,11 @@ fastq_dir="$PWD/WGS/AQ/method2/Geneious/data"
 
 Every FASTQ should return `OK`. Import only completed `.fastq.gz` files that pass the check. If a finished file fails MD5, move that file aside and run the block again. Method 2 uses the checksum-verified ENA downloads directly, with the mapper's **Do not trim** setting. FastQC can be used to inspect the downloads before import. For example, the original B-strain FASTQs already contained reads of 35–151 bp in the group's FastQC report. [URL manifest](method1/data/wgs_fastq_urls.txt) · [MD5 manifest](method1/data/wgs_fastq_md5.txt) · [ENA generated FASTQ documentation](https://ena-docs.readthedocs.io/en/latest/retrieval/file-download/archive-generated-files.html) · [B-strain FastQC report](../QC/results/fastqc/SRR11318248_1_fastqc.html)
 
-### 2.3 Download and import the CEN.PK 113-7D reference
+### 2.3 Prepare and import the CEN.PK 113-7D reference
 
-1. Download the annotated **CEN.PK 113-7D assembly GCA_000269885.1 (ASM26988v1)** in GenBank format and the matching FASTA. Save them in `WGS/AQ/method2/Geneious/reference/` and decompress them to `GCA_000269885.1_ASM26988v1_genomic.gbff` and `GCA_000269885.1_ASM26988v1_genomic.fna`. Use the GenBank file for the Geneious import and the FASTA for the length check. [NCBI assembly record](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000269885.1/) · [Annotated GenBank download](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/269/885/GCA_000269885.1_ASM26988v1/GCA_000269885.1_ASM26988v1_genomic.gbff.gz) · [Matching FASTA download](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/269/885/GCA_000269885.1_ASM26988v1/GCA_000269885.1_ASM26988v1_genomic.fna.gz)
+1. Use the checked-in files in `WGS/AQ/method2/Geneious/reference/` for **CEN.PK 113-7D assembly GCA_000269885.1 (ASM26988v1)**. Import the GenBank file into Geneious and use the matching FASTA for step 2.8. Both repository files are already decompressed. [Repository GenBank](method2/Geneious/reference/GCA_000269885.1_ASM26988v1_genomic.gbff) · [Repository FASTA](method2/Geneious/reference/GCA_000269885.1_ASM26988v1_genomic.fna) · [NCBI assembly record](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000269885.1/)
+
+   If you need to obtain either file from NCBI, download the corresponding archive and decompress it into the same directory. [NCBI GenBank download](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/269/885/GCA_000269885.1_ASM26988v1/GCA_000269885.1_ASM26988v1_genomic.gbff.gz) · [NCBI FASTA download](https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/269/885/GCA_000269885.1_ASM26988v1/GCA_000269885.1_ASM26988v1_genomic.fna.gz)
 2. In Geneious, select **Local** and create a folder for the reference. YI stored it in `Fig2b_yMCb`. With that folder selected, open **File → Import → Files…** or press **Ctrl+I** and select the decompressed `.gbff` file. If prompted, select **GenBank** as the format and confirm the import destination.
 3. In **Grouping Sequences**, click **Create list**. Check that the new reference document lists **70 sequences**. Use that entire list for every alignment. Chromosome VII is displayed as `CM001528` in Geneious and as `CM001528.1` in the FASTA. `YGR067C` is annotated as `CENPK1137D_3033` on the reverse strand, at `622090–624504` in 1-based coordinates. [Geneious import manual](https://manual.geneious.com/en/latest/ImportExport.html)
 
@@ -212,9 +225,9 @@ Every FASTQ should return `OK`. Import only completed `.fastq.gz` files that pas
 ### 2.5 Map to the whole reference and save the alignment report
 
 1. Select the paired read list for the sample. Open **Align/Assemble → Map to Reference…**. In **Reference Sequence**, click **Choose…**, navigate to the reference folder under **Local**, and select the full `GCA_000269885.1_ASM26988v1…` list.
-2. Set **Mapper** to **Geneious** and **Trim** to **Do not trim**. Use the same sensitivity and advanced options across samples. Our exported reports show five fine-tuning iterations. The original project's sensitivity setting remains unverified. When starting from the published instructions, **Medium Sensitivity/Fast** and **Iterate up to 5 times** provide a documented Geneious starting configuration. Record the actual options you use. [Geneious mapping tutorial](https://www.geneious.com/tutorials/map-to-reference)
+2. Set **Mapper** to **Geneious** and **Trim** to **Do not trim** to map the original ENA reads. Use the same sensitivity and advanced options across samples. The archived assembly reports confirm five fine-tuning iterations. The sensitivity used in YI's original run remains unverified from those reports. For a fresh run, **Medium Sensitivity/Fast** and **Iterate up to 5 times** are starting settings from the official Geneious tutorial. Record the settings actually used in the rerun. [Geneious mapping tutorial](https://www.geneious.com/tutorials/map-to-reference)
 3. Under **Results**, tick **Save contigs** and **Save assembly report**. Click **OK** and wait for the contigs and report to appear.
-4. Select the report document and open its **Assembly Report** tab. Record the total reads, mapped reads, and the number of contigs. The percentage is `100 × mapped reads / total reads`. Use **Show Options** to verify **Do not trim** and save a screenshot of the options, since our exported HTML reports did not retain the trim setting.
+4. Select the report document and open its **Assembly Report** tab. Record the total reads, mapped reads, and the number of contigs. The percentage is `100 × mapped reads / total reads`. In **Show Options**, verify the trim setting and capture the mapper, sensitivity, fine-tuning, and any changed advanced options. The archived HTML reports omit the trim and sensitivity settings.
 5. With the report document selected, click **Export → Export Documents…**. Select **Text (HTML)** and proceed if warned about metadata. Save as `<sample>_Geneious_assembly_report.html` in `WGS/AQ/method2/Geneious/results/`. [Geneious mapping manual](https://manual.geneious.com/en/latest/AssemblyMapping.html#map-to-reference) · [Geneious export manual](https://manual.geneious.com/en/latest/ImportExport.html#exporting-files)
 
 ### 2.6 Find and export chromosome VII variants
@@ -245,7 +258,7 @@ Each alignment produced 70 contigs and ran five fine-tuning iterations. The Gene
 
 ### 2.8 Regenerate the Geneious protein-length CSV
 
-Run this command from the repository root in Ubuntu/WSL after placing the three variant CSVs and the matching FASTA in the folders above. Python 3 is sufficient for this calculation. The same command works on CREATE with the same directory layout. To reuse the FASTA from Method 1 on CREATE, set the `--reference` value to `reference/GCA_000269885.1_ASM26988v1_genomic.fna`.
+Run this command from the repository root in Ubuntu/WSL. For a quick check, use the three variant CSVs and the matching FASTA already in the clone. For a fresh run, save your own variant CSVs in the results folder first. Python 3 is sufficient for this calculation. The same command works on CREATE with the same directory layout. To reuse the FASTA from Method 1 on CREATE, set the `--reference` value to `reference/GCA_000269885.1_ASM26988v1_genomic.fna`.
 
 ```bash
 geneious_dir="$PWD/WGS/AQ/method2/Geneious"
@@ -270,7 +283,7 @@ Both methods use the same CEN.PK 113-7D assembly release `GCA_000269885.1` and a
 1. **Get the repository.** Clone the group repository on CREATE HPC for Method 1. If using the Method 2 batch-download commands, also have a copy of the repository on the computer where you run Ubuntu/WSL. Run the download commands from the repository root, where the `WGS` directory is visible. [Group repository](https://github.com/micheliaalbas3499-hub/1002-paper_1-Group19)
 2. **Collect the FASTQ pairs and check the files.** Use the links in [step 2.2](#22-download-the-paired-end-wgs-reads-from-ena) or the transfer command in Method 1. Download the two mates for each selected run. Use six files for the three evolved samples or 12 files for the complete six-sample comparison. Check each file against the corresponding MD5 before opening it or submitting an analysis job.
 3. **Run Method 1 on CREATE HPC.** Put the 12 verified FASTQs in `raw/wgs/`, create `logs/`, and follow the Method 1 transfer or verification step to produce `raw/wgs/DOWNLOAD_COMPLETE`. Build the listed software environment. Submit `WGS/AQ/method1/scripts/fig2b_pipeline.sh` with `sbatch` from the repository root, then use `sacct` to check the job's state and exit code. After completion, collect the six sorted BAMs and mapping statistics from `alignment/` and the indexed cohort VCF from `variants/`. Run `bash WGS/AQ/method1/scripts/export_ygr067c_csv.sh` and check `results/fig2b/YGR067C_variants.csv` against the archived comparison table. Use step 5 to reproduce the 159-aa comparison from that regional CSV and the indexed reference. [Pipeline script](method1/scripts/fig2b_pipeline.sh) · [CSV export script](method1/scripts/export_ygr067c_csv.sh) · [Committed variant table](method1/data/YGR067C_variants.csv)
-4. **Run Method 2 in Geneious Prime.** Install and activate the software in [step 2.1](#21-download-install-and-activate-geneious-prime). Follow [steps 2.3–2.6](#23-download-and-import-the-cenpk-113-7d-reference) to import the full reference list, map each paired FASTQ run with **Do not trim**, and save the HTML assembly report and chromosome VII polymorphism CSV in `WGS/AQ/method2/Geneious/results/`. Use [step 2.8](#28-regenerate-the-geneious-protein-length-csv) to regenerate the length CSV.
+4. **Run Method 2 in Geneious Prime.** Install and activate the software in [step 2.1](#21-download-install-and-activate-geneious-prime). Follow [steps 2.3–2.6](#23-prepare-and-import-the-cenpk-113-7d-reference) to import the full reference list, map each paired FASTQ run with **Do not trim**, and save the HTML assembly report and chromosome VII polymorphism CSV in `WGS/AQ/method2/Geneious/results/`. Use [step 2.8](#28-regenerate-the-geneious-protein-length-csv) to regenerate the length CSV.
 5. **Check the handoff files.** Match the assembly report and the variant CSV to the sample and run accession. For Method 1, confirm that the cohort VCF has all six sample names. For Method 2, confirm that each completed sample has one report and one CSV.
 
 ### What matches and what differs
