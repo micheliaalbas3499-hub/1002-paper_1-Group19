@@ -1,0 +1,18 @@
+Reference CDS length: 2415
+Lineage B CDS length: 2414
+
+Codon comparison:
+Position	Reference	Lineage B
+640	CAT	ATG
+641	GCT	CTA
+642	ATT	TTG
+643	GTA	TAT
+644	TCT	CTT
+645	TCA	CAT
+646	TTA	TAA
+647	AGA	GAG
+648	GAT	ATA
+649	AAT	ATA
+650	ATT	TTC
+Reference first stop: 805 protein length: 804
+Lineage B first stop: 646 protein length: 645

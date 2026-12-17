@@ -1,0 +1,6 @@
+alignment/yMCa.flagstat.txt 12729447 + 0 primary mapped (95.39% : N/A)
+alignment/yMCb.flagstat.txt 10772790 + 0 primary mapped (94.53% : N/A)
+alignment/yMCc.flagstat.txt 16957301 + 0 primary mapped (95.50% : N/A)
+alignment/yeCa.flagstat.txt 16981175 + 0 primary mapped (97.51% : N/A)
+alignment/yeCb.flagstat.txt 14169787 + 0 primary mapped (97.81% : N/A)
+alignment/yeCc.flagstat.txt 18010351 + 0 primary mapped (97.29% : N/A)
