@@ -1,0 +1,8 @@
+method.algorithm.referenceAssembly=GeneiousRNA.reference
+method.GeneiousRNA.reference.sensitivity=medium
+method.GeneiousRNA.reference.RNASeqMethod=spanAnnotations
+method.GeneiousRNA.reference.intronType=mRNA
+trimOptions.method=noTrim
+results.saveReport=true
+results.generateContigs=true
+results.generateConsensusSequencesReference=false
