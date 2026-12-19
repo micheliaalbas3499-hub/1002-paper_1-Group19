@@ -1,0 +1,5 @@
+Sample,VCF_position,Affected_position,REF,ALT,CDS_position,Codon_position,Reference_codon,Mutant_codon,Effect
+yMCb,622627,622628,AT,A,1877,626,GAT,GTT,Frameshift
+yMCc,623322,623322,A,T,1183,395,TTT,ATT,Substitution
+yMCc,623329,623329,G,C,1176,392,TAC,TAG,Stop gained
+yMCa,623717,623717,G,C,788,263,TCA,TGA,Stop gained

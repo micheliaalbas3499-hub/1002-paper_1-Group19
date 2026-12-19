@@ -1,0 +1,5 @@
+Lineage,Genomic_position,Genomic_change,CDS_change,Codon_position,Reference_codon,Mutant_codon,Protein_change,Consequence
+A,623717,G>C,c.788C>G,263,TCA,TGA,p.Ser263Ter,Nonsense
+B,622628,delT,c.1877delA,626,GAT,GTT,p.Asp626ValfsTer21,Frameshift
+C,623329,G>C,c.1176C>G,392,TAC,TAG,p.Tyr392Ter,Nonsense
+C,623322,A>T,c.1183T>A,395,TTT,ATT,p.Phe395Ile,Downstream_of_premature_stop
