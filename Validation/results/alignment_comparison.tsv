@@ -1,0 +1,17 @@
+Sample	Metric	Original	Validation	Match
+SRR11318268	Number of input reads	37993261	37993261	True
+SRR11318268	Uniquely mapped reads number	33746996	33746996	True
+SRR11318268	Uniquely mapped reads %	88.82%	88.82%	True
+SRR11318268	% of reads mapped to multiple loci	8.73%	8.73%	True
+SRR11318269	Number of input reads	38781758	38781758	True
+SRR11318269	Uniquely mapped reads number	34554706	34554706	True
+SRR11318269	Uniquely mapped reads %	89.10%	89.10%	True
+SRR11318269	% of reads mapped to multiple loci	8.49%	8.49%	True
+SRR11318270	Number of input reads	36437315	36437315	True
+SRR11318270	Uniquely mapped reads number	32622338	32622338	True
+SRR11318270	Uniquely mapped reads %	89.53%	89.53%	True
+SRR11318270	% of reads mapped to multiple loci	8.05%	8.05%	True
+SRR11318271	Number of input reads	38985068	38985068	True
+SRR11318271	Uniquely mapped reads number	34099187	34099187	True
+SRR11318271	Uniquely mapped reads %	87.47%	87.47%	True
+SRR11318271	% of reads mapped to multiple loci	10.39%	10.39%	True
