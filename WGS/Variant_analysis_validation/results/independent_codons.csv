@@ -1,0 +1,5 @@
+genomic_position,ref,alt,codon_number,reference_codon,mutant_codon
+622627,AT,A,626,GAT,GTT
+623322,A,T,395,TTT,ATT
+623329,G,C,392,TAC,TAG
+623717,G,C,263,TCA,TGA

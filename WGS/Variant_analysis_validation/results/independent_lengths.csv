@@ -1,0 +1,8 @@
+sample,first_stop_codon,protein_length_aa,matches_reported_length
+reference,805,804,MATCH
+yMCa,263,262,MATCH
+yMCb,646,645,MATCH
+yMCc,392,391,MATCH
+yeCa,805,804,MATCH
+yeCb,805,804,MATCH
+yeCc,805,804,MATCH
