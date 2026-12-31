@@ -1,5 +1,11 @@
 # Figure 4 — RNA-seq differential expression and central carbon metabolism
 
+## Handover from alignment and quantification
+
+Yue (A) mapped the four RNA-seq samples with Geneious RNA and quantified expression in Geneious Prime. The [AQ handover](../AQ/README.md) included chromosome-level CSV files with fractional counts from weighted read assignment. A combined matrix of raw integer counts for all four samples was unavailable at handover. I (YI, B) therefore used an alternative workflow to generate the [count matrix](input/counts.tsv) for DESeq2 in R. I aligned the same untrimmed reads with HISAT2 and used featureCounts to count paired-end fragments per gene. I then used the DESeq2 results to colour the [Figure 4 pathway map](results/Figure4_RNAseq_network.pdf) according to the adjusted p-values and log2 fold changes for reconstructed EC relative to the parental strain.
+
+**I applied the paper’s stated screening criterion of adjusted p < 0.01.** This yielded 208 significant genes (106 upregulated and 102 downregulated), compared with 243 reported in the article. Differences in alignment, annotation and read assignment can affect which genes pass the threshold. Applying the same cutoff to the published supplementary table yielded 194 significant genes. Of these, 160 were also significant in our analysis, and all 160 agreed in direction. Section 5 gives the [gene-by-gene comparison](results/fig4_comparison.csv).
+
 YI (B) carried out this analysis. Yue (A) is the independent validator. We compared the reconstructed EC strain with its parental strain, CEN.PK 113-5D, using four paired-end RNA-seq libraries from [Espinosa et al. (2020)](https://doi.org/10.1038/s41467-020-19390-9).
 
 **The fastest way to reproduce the figure is to start with the included integer count matrix.** Section 3 runs the analysis in RStudio or on CREATE. Section 4 shows how to rebuild the matrix from the eight original FASTQ files.
