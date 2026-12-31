@@ -1,0 +1,30 @@
+"database","direction","id","term","hits","adjusted_p"
+"GO","Upregulated","GO:0034219","carbohydrate transmembrane transport",9,6.90539139259585e-06
+"GO","Upregulated","GO:0008643","carbohydrate transport",9,8.81698918076262e-06
+"GO","Upregulated","GO:0015144","carbohydrate transmembrane transporter activity",8,1.78608271351019e-05
+"GO","Upregulated","GO:0005975","carbohydrate metabolic process",18,7.99445717383685e-05
+"GO","Upregulated","GO:0005351","carbohydrate:proton symporter activity",7,0.0001304088333143
+"GO","Upregulated","GO:0005402","carbohydrate:monoatomic cation symporter activity",7,0.0001304088333143
+"GO","Upregulated","GO:0015295","solute:proton symporter activity",7,0.0013298559387989
+"GO","Upregulated","GO:0016052","carbohydrate catabolic process",11,0.00153340408593189
+"GO","Downregulated","GO:0009277","fungal-type cell wall",19,1.38527158336921e-11
+"GO","Downregulated","GO:0005618","cell wall",19,1.59825503302174e-11
+"GO","Downregulated","GO:0030312","external encapsulating structure",19,1.84172870529858e-11
+"GO","Downregulated","GO:0009060","aerobic respiration",17,7.57204104814429e-09
+"GO","Downregulated","GO:0045333","cellular respiration",17,3.29112565080135e-08
+"GO","Downregulated","GO:0006091","generation of precursor metabolites and energy",19,3.98520243768463e-07
+"GO","Downregulated","GO:0006099","tricarboxylic acid cycle",9,4.6705185503952e-07
+"GO","Downregulated","GO:0015980","energy derivation by oxidation of organic compounds",18,1.11528395131373e-06
+"KEGG","Upregulated","sce00051","Fructose and mannose metabolism",6,4.16648655694143e-05
+"KEGG","Upregulated","sce00052","Galactose metabolism",5,0.00143035997376965
+"KEGG","Upregulated","sce00500","Starch and sucrose metabolism",5,0.0210642881445783
+"KEGG","Upregulated","sce01100","Metabolic pathways",23,0.0210642881445783
+"KEGG","Upregulated","sce04081","Hormone signaling",3,0.0303163564411351
+"KEGG","Downregulated","sce01200","Carbon metabolism",15,8.87409649706449e-10
+"KEGG","Downregulated","sce01100","Metabolic pathways",33,4.70916735316426e-08
+"KEGG","Downregulated","sce00020","Citrate cycle (TCA cycle)",8,3.86107693917198e-07
+"KEGG","Downregulated","sce01110","Biosynthesis of secondary metabolites",18,8.50986126016223e-05
+"KEGG","Downregulated","sce00190","Oxidative phosphorylation",9,8.73085005000899e-05
+"KEGG","Downregulated","sce00630","Glyoxylate and dicarboxylate metabolism",6,0.000167825281184721
+"KEGG","Downregulated","sce01210","2-Oxocarboxylic acid metabolism",6,0.00161412715060651
+"KEGG","Downregulated","sce01230","Biosynthesis of amino acids",9,0.00318583012179579
